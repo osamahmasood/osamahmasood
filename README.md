@@ -33,9 +33,8 @@ Code for the paper *Elevation Outlasts Fire Severity* below. The pipeline runs f
 
 ## Publications
 
-- **Elevation Outlasts Fire Severity as the Dominant Driver of Post-Fire Vegetation Recovery in Kosciuszko National Park**
-  *Fire* (MDPI), 2026, accepted.
-  [[Preprint]](https://www.preprints.org/manuscript/202609.1265/v1) [[Code]](https://github.com/osamahmasood/kosciuszko-postfire-recovery)
+- **Temporal Changes in the Relative Importance of Fire Severity and Elevation in Explaining Post-Fire Vegetation Greenness Recovery in Kosciuszko National Park**  
+  *Fire*, 9(11), 519 (2026). [DOI](https://doi.org/10.3390/fire9110519) · [Code](https://github.com/osamahmasood/kosciuszko-postfire-recovery)
 
 - **HGC-YOLO: Hierarchical Gating and Corner-Based Regression for Small-Object Detection in UAV Imagery**
   Under review at *Image and Vision Computing*.
