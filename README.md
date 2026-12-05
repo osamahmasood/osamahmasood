@@ -40,7 +40,9 @@ Code for the paper *Elevation Outlasts Fire Severity* below. The pipeline runs f
   Under review at *Image and Vision Computing*.
   Raises VisDrone2019-DET mAP@0.5 from 40.8% to 46.2% over YOLOv8s, ahead of YOLOv9–v12 and RT-DETR.
 
-**Current work:** DCAT, a detection-conditioned multi-object tracker for small targets in UAV video, and a field-based assessment of global soil, terrain and land-cover products for cold-region carbon on the Qinghai–Tibet Plateau.
+- **DCAT: Detection-Conditioned Multi-Object Tracking for Small Targets in UAV Video**
+  Submitted to *Neurocomputing*.
+  Extends BoT-SORT with motion compensation, buffered Mahalanobis association, scale-aware Kalman filtering, and periodic keyframe re-anchoring to address scale drift.
 
 ## Background
 
