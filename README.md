@@ -2,7 +2,7 @@
 
 # Osamah Masood
 
-**Computer vision for UAV imagery · Remote sensing & geospatial machine learning**
+**Computer Vision · Remote Sensing · Geospatial Analysis · Machine Learning**
 
 MSc Computer Science, Dalian University of Technology
 
