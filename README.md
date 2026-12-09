@@ -1,9 +1,7 @@
 <!-- Animated header banner -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9a8f&height=220&section=header&text=Osamah%20Masood&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Vision%20%C2%B7%20Remote%20Sensing%20%C2%B7%20Cold%20Regions%20%C2%B7%20Machine%20Learning&descSize=18&descAlignY=60" alt="Osamah Masood banner" />
-
-<p align="center"><b>Detecting small objects in UAV imagery &nbsp;·&nbsp; Tracking Arctic thaw slumps &nbsp;·&nbsp; Reading frozen ground from space</b></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9a8f&height=220&section=header&text=Osamah%20Masood&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=COMPUTER%20VISION%20%20%7C%20%20REMOTE%20SENSING%20%20%7C%20%20MEDICAL%20IMAGE%20ANALYSIS&descSize=18&descAlignY=60" alt="Osamah Masood banner" />
 
 <br/>
 
