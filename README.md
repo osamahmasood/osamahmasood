@@ -22,7 +22,7 @@
 <img src="https://img.shields.io/badge/Published-Fire%202026-success?style=flat-square" alt="Published in Fire" />
 <img src="https://img.shields.io/badge/Under%20review-4%20manuscripts-blue?style=flat-square" alt="Under review" />
 
-[Research](#research) &nbsp;·&nbsp; [Highlights](#highlights) &nbsp;·&nbsp; [Open Source](#open-source) &nbsp;·&nbsp; [Publications](#publications) &nbsp;·&nbsp; [Skills](#skills) &nbsp;·&nbsp; [Contact](#contact)
+[Research](#research) &nbsp;·&nbsp; [Open Source](#open-source) &nbsp;·&nbsp; [Publications](#publications) &nbsp;·&nbsp; [Skills](#skills) &nbsp;·&nbsp; [Contact](#contact)
 
 </div>
 
@@ -33,16 +33,6 @@
 I am an MSc student at Dalian University of Technology. My work sits between **computer vision** and **environmental remote sensing**, and the two feed each other: ideas I develop for tracking small objects in UAV video, such as tracking by association, carry over to multi-year satellite records of Arctic and alpine landscapes.
 
 What I care about most is **evaluation that holds up**. That means careful ablations, significance testing, bootstrap intervals, and validation on locations the model has never seen.
-
-## Highlights
-
-<div align="center">
-
-| 46.2% | 98.8% | 67,639 | 592,344 |
-|:-----:|:-----:|:------:|:-------:|
-| mAP@0.5 on VisDrone2019-DET (YOLOv8s baseline: 40.8%) | tracking accuracy on pan-Arctic thaw slump tracks | multi-year slump tracks built from 113,064 detections | InSAR pixels in a full-grid validation |
-
-</div>
 
 ## Research
 
