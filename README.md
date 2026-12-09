@@ -10,8 +10,8 @@
 
 <br/>
 
-<!-- Roaming satellite and drone animation (file lives in assets/hero-animation.svg) -->
-<img width="100%" src="assets/hero-animation.svg" alt="A satellite orbiting above while a drone flies over terrain and detects targets" />
+<!-- Roaming satellite and drone animation (file lives in hero-animation.svg) -->
+<img width="100%" src="hero-animation.svg" alt="A satellite orbiting above while a drone flies over terrain and detects targets" />
 
 <br/>
 
