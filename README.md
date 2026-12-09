@@ -10,6 +10,11 @@
 
 <br/>
 
+<!-- Roaming satellite and drone animation (file lives in assets/hero-animation.svg) -->
+<img width="100%" src="assets/hero-animation.svg" alt="A satellite orbiting above while a drone flies over terrain and detects targets" />
+
+<br/>
+
 **MSc Computer Science and Technology, Dalian University of Technology** (2024 to 2027)
 
 <a href="mailto:osamahm32@gmail.com"><img src="https://img.shields.io/badge/Email-osamahm32%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
