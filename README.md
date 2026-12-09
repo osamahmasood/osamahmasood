@@ -46,7 +46,7 @@ YOLO-family design for sub-32 px targets, with gating and attention modules, mul
 </td>
 <td width="33%" valign="top">
 
-### Cold-region remote sensing
+### Remote sensing & Geospatial analysis
 Sentinel-1 InSAR, Sentinel-2 time series and multi-year detection records. Physics-constrained inversion of frost-creep motion, permafrost trajectory under CMIP6 warming, and fitness-for-purpose checks of global gridded products against field sites.
 
 </td>
