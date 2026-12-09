@@ -3,10 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9a8f&height=220&section=header&text=Osamah%20Masood&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Vision%20%C2%B7%20Remote%20Sensing%20%C2%B7%20Cold%20Regions%20%C2%B7%20Machine%20Learning&descSize=18&descAlignY=60" alt="Osamah Masood banner" />
 
-<!-- Typing animation -->
-<a href="https://github.com/osamahmasood">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=2C9A8F&center=true&vCenter=true&width=760&height=48&lines=Detecting+small+objects+in+UAV+imagery;Tracking+Arctic+thaw+slumps+across+a+decade;Reading+frozen+ground+from+Sentinel-1+InSAR;Validating+models+on+places+they+have+never+seen;Open+to+PhD+positions+and+collaborations" alt="Typing animation" />
-</a>
+<p align="center"><b>Detecting small objects in UAV imagery &nbsp;·&nbsp; Tracking Arctic thaw slumps &nbsp;·&nbsp; Reading frozen ground from space</b></p>
 
 <br/>
 
